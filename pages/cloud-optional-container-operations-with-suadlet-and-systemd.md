@@ -7,6 +7,8 @@ description:
 tags:
 ---
 
+This presentation was cancelled. I hope to re-schedule it soon. Follow the [Devops Maven](https://luma.com/devops-maven) to get notified.
+
 
 ## Abstract
 
@@ -42,5 +44,6 @@ efficient "Cloud Optional" setup on your own (virtual) hardware.
 
 60 min
 
-
+<!--
 <a class="button is-primary" href="https://luma.com/b37ej9tz">register</a>
+-->
