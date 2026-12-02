@@ -27,5 +27,10 @@ You'll learn how Nix can help make development and deployment more consistent an
 
 60 min
 
+## Links
 
-<a class="button is-primary" href="">register</a>
+* [Nix](https://nix.dev/)
+* [Oliver Davies](https://www.oliverdavies.uk/)
+
+
+<a class="button is-primary" href="https://luma.com/7q210r4w">register</a>
